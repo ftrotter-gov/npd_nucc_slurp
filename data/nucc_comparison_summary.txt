@@ -1,7 +1,7 @@
 NUCC Data Comparison Summary
 ========================================
 
-Downloaded dataset: /Users/ftrotter/Downloads/nucc_taxonomy_251.csv
+Downloaded dataset: nucc_taxonomy_261.csv
 Scraped dataset: ./data/nucc_codes.csv
 
 Total records in merged dataset: 921

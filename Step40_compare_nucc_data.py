@@ -14,6 +14,7 @@ The script performs an outer join on the taxonomy codes to identify:
 
 import pandas as pd
 import argparse
+import csv
 import sys
 import os
 from pathlib import Path
@@ -25,20 +26,23 @@ def load_and_validate_csv(file_path, file_description):
             print(f"Error: {file_description} file not found at {file_path}")
             return None
         
-        # Count actual lines in file for verification
-        with open(file_path, 'r') as f:
-            total_lines = len(f.readlines())
-        
+        # NUCC definitions and notes can span several lines in a single CSV record.
+        with open(file_path, newline="", encoding="utf-8-sig") as source:
+            reader = csv.reader(source)
+            next(reader, None)
+            expected_rows = sum(1 for row in reader if row)
+
         # Load with pandas
         df = pd.read_csv(file_path)
         
         # Detailed verification output
         print(f"=== {file_description} Import Verification ===")
         print(f"  File path: {file_path}")
-        print(f"  Total lines in file (wc -l equivalent): {total_lines}")
-        print(f"  Expected data rows (total - header): {total_lines - 1}")
+        print(f"  Expected CSV records excluding header: {expected_rows}")
         print(f"  Pandas DataFrame rows loaded: {len(df)}")
-        print(f"  ✅ Import verification: {len(df) == total_lines - 1}")
+        if len(df) != expected_rows:
+            raise ValueError(f"Expected {expected_rows} CSV records, loaded {len(df)}")
+        print("  ✅ Import verification: True")
         print(f"  Columns: {list(df.columns)}")
         
         return df
@@ -172,7 +176,7 @@ def main():
     with open(summary_file, 'w') as f:
         f.write("NUCC Data Comparison Summary\n")
         f.write("=" * 40 + "\n\n")
-        f.write(f"Downloaded dataset: {args.download_csv}\n")
+        f.write(f"Downloaded dataset: {Path(args.download_csv).name}\n")
         f.write(f"Scraped dataset: {args.scrapped_csv}\n\n")
         f.write(f"Total records in merged dataset: {len(merged_df)}\n")
         f.write(f"Records in both datasets: {both_present.sum()}\n")

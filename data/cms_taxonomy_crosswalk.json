@@ -1,0 +1,3398 @@
+[
+  {
+    "MEDICARE SPECIALTY CODE": "01",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Practice",
+    "PROVIDER TAXONOMY CODE": "208D00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/General Practice"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "208600000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2086H0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2086S0120X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Pediatric Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2086S0122X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Plastic and Reconstructive Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2086S0105X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Surgery of the Hand"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2086S0102X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Surgical Critical Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2086X0206X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Surgical Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2086S0127X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Trauma Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2086S0129X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Vascular Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "208G00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Thoracic Surgery (Cardiothoracic Vascular Surgery)"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "204F00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Transplant Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "208C00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Colon & Rectal Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "207T00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Neurological Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "204E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Oral & Maxillofacial Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "207X00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "207XS0114X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery/Adult Reconstructive Orthopedic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "207XX0004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery/Foot and Ankle Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "207XS0106X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery/Hand Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "207XS0117X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery/Orthopedic Surgery of the Spine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "207XX0801X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery/Orthopedic Trauma"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "207XP3100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery/Pediatric Orthopedic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "207XX0005X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery/Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "208200000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Plastic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2082S0099X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Plastic Surgery/Plastic Surgery Within the Head & Neck"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "02",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/General Surgery",
+    "PROVIDER TAXONOMY CODE": "2082S0105X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Plastic Surgery/Surgery of the Hand"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "03",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Allergy/ Immunology",
+    "PROVIDER TAXONOMY CODE": "207K00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Allergy and Immunology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "03",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Allergy/ Immunology",
+    "PROVIDER TAXONOMY CODE": "207KA0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Allergy and Immunology/Allergy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "03",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Allergy/ Immunology",
+    "PROVIDER TAXONOMY CODE": "207KI0005X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Allergy and Immunology/Clinical & Laboratory Immunology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "04",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Otolaryngology",
+    "PROVIDER TAXONOMY CODE": "207Y00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Otolaryngology "
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "04",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Otolaryngology",
+    "PROVIDER TAXONOMY CODE": "207YS0123X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Otolaryngology/Facial Plastic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "04",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Otolaryngology",
+    "PROVIDER TAXONOMY CODE": "207YX0602X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Otolaryngology/Otolaryngic Allergy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "04",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Otolaryngology",
+    "PROVIDER TAXONOMY CODE": "207YX0905X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Otolaryngology/Otolaryngology/Facial Plastic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "04",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Otolaryngology",
+    "PROVIDER TAXONOMY CODE": "207YX0901X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Otolaryngology/Otology &Neurotology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "04",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Otolaryngology",
+    "PROVIDER TAXONOMY CODE": "207YP0228X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Otolaryngology/Pediatric Otolaryngology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "04",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Otolaryngology",
+    "PROVIDER TAXONOMY CODE": "207YX0007X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Otolaryngology/Plastic Surgery within the Head & Neck"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "04",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Otolaryngology",
+    "PROVIDER TAXONOMY CODE": "207YS0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Otolaryngology/Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "05",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Anesthesiology",
+    "PROVIDER TAXONOMY CODE": "207L00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Anesthesiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "05",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Anesthesiology",
+    "PROVIDER TAXONOMY CODE": "207LA0401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Anesthesiology/Addiction Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "05",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Anesthesiology",
+    "PROVIDER TAXONOMY CODE": "207LC0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Anesthesiology/Critical Care Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "05",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Anesthesiology",
+    "PROVIDER TAXONOMY CODE": "207LH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Anesthesiology/Hospice and Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "05",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Anesthesiology",
+    "PROVIDER TAXONOMY CODE": "207LP2900X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Anesthesiology/Pain Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "05",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Anesthesiology",
+    "PROVIDER TAXONOMY CODE": "207LP3000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Anesthesiology/Pediatric Anesthesiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "06",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Cardiovascular Disease (Cardiology)",
+    "PROVIDER TAXONOMY CODE": "207RC0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Cardiovascular Disease"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "07",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Dermatology",
+    "PROVIDER TAXONOMY CODE": "207N00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Dermatology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "07",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Dermatology",
+    "PROVIDER TAXONOMY CODE": "207NI0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Dermatology, Clinical & Laboratory Dermatological Immunology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "07",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Dermatology",
+    "PROVIDER TAXONOMY CODE": "207ND0101X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Dermatology, MOHS-Micrographic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "07",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Dermatology",
+    "PROVIDER TAXONOMY CODE": "207ND0900X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Dermatology, Dermapathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "07",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Dermatology",
+    "PROVIDER TAXONOMY CODE": "207NP0225X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Dermatology, Pediatric Dermatology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "07",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Dermatology",
+    "PROVIDER TAXONOMY CODE": "207NS0135X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic &Osteopathic Physicians/Dermatology, Procedural Dermatology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207Q00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207QA0401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Addiction Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207QA0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Adolescent Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207QA0505X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Adult Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207QB0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Bariatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207QG0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Geriatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207QH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Hospice and Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207QS0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207QS1201X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "08",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Family Practice",
+    "PROVIDER TAXONOMY CODE": "207QD0401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine/Diabetology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "09",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Interventional Pain Management",
+    "PROVIDER TAXONOMY CODE": "208VP0014X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pain Medicine, Interventional Pain Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "10",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Gastroenterology",
+    "PROVIDER TAXONOMY CODE": "207RG0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Gastroenterology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207R00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RA0401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Addiction Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RA0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Adolescent Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RA0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Advanced Heart Failure and Transplant Cardiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RA0201X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Allergy & Immunology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RB0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Bariatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RC0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Cardiovascular Disease"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RI0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Clinical & Laboratory Immunology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RC0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Critical Care Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RE0101X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Endocrinology, Diabetes, & Metabolism"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RG0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Gastroenterology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RG0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Geriatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RH0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Hematology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RH0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Hematology & Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RI0008X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Hepatology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Hospice and Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RI0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Infectious Disease"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RM1200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Magnetic Resonance Imaging (MRI)"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RX0202X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Medical Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RN0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Nephrology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RP1001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Pulmonary Disease"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RR0500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Rheumatology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RS0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RS0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207RT0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Transplant Hepatology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "11",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Internal Medicine",
+    "PROVIDER TAXONOMY CODE": "207QB0505X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine/Diabetology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "12",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Osteopathic Manipulative Medicine",
+    "PROVIDER TAXONOMY CODE": "204D00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Neuromusculoskeletal Medicine & OMM"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "12",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Osteopathic Manipulative Medicine",
+    "PROVIDER TAXONOMY CODE": "204C00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Neuromusculoskeletal Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "13",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neurology",
+    "PROVIDER TAXONOMY CODE": "2084N0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Psychiatry and Neurology, Neurology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "13",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neurology",
+    "PROVIDER TAXONOMY CODE": "2084N0402X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Psychiatry and Neurology, Neurology with Special Qualifications in Child Neurology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "13",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neurology",
+    "PROVIDER TAXONOMY CODE": "2085N0700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Radiology/Neuroradiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "13",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neurology",
+    "PROVIDER TAXONOMY CODE": "2084E0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Psychiatry and Neurology, Epilepsy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "13",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neurology",
+    "PROVIDER TAXONOMY CODE": "2084A2900X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Psychiatry & Neurology/Neurocritical Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "14",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neurosurgery",
+    "PROVIDER TAXONOMY CODE": "207T00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Neurological Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "15",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Speech Language Pathologist",
+    "PROVIDER TAXONOMY CODE": "235Z00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Speech, Language and Hearing Service Providers   "
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207V00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VB0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Bariatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VC0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Critical Care Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VF0040X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Female Pelvic Medicine and Reconstructive Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VX0201X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Gynecologic Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VG0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Gynecology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Hospice and Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VM0101X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Maternal & Fetal Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VC0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Complex Family Planning"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VX0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Obstetrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "16",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Obstetrics & Gynecology",
+    "PROVIDER TAXONOMY CODE": "207VE0102X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Reproductive Endocrinology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "17",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hospice and Palliative Care",
+    "PROVIDER TAXONOMY CODE": "2086H0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, General Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "17",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hospice and Palliative Care",
+    "PROVIDER TAXONOMY CODE": "207QH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Family Practice"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "17",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hospice and Palliative Care",
+    "PROVIDER TAXONOMY CODE": "207LH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Anesthesiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "17",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hospice and Palliative Care",
+    "PROVIDER TAXONOMY CODE": "207RH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Internal Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "17",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hospice and Palliative Care",
+    "PROVIDER TAXONOMY CODE": "207VH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Obstetrics & Gynecology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "17",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hospice and Palliative Care",
+    "PROVIDER TAXONOMY CODE": "2084H0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Neuropsychiatry"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "17",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hospice and Palliative Care",
+    "PROVIDER TAXONOMY CODE": "207PH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery/Hospice and Palliative Medicine, Emergency Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "18",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Ophthalmology",
+    "PROVIDER TAXONOMY CODE": "207W00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ophthalmology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "18",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Ophthalmology",
+    "PROVIDER TAXONOMY CODE": "207WX0009X           ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ophthalmology, Glaucoma Specialist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "18",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Ophthalmology",
+    "PROVIDER TAXONOMY CODE": "207WX0107X    ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ophthalmology, Retina Specialist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "19",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Ophthalmology",
+    "PROVIDER TAXONOMY CODE": "207WX0108X    ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ophthalmology, Uveitis and Ocular Inflammatory Disease"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "18",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Ophthalmology",
+    "PROVIDER TAXONOMY CODE": "207WX0109X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ophthalmology/Neuro-ophthalmology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "18",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Ophthalmology",
+    "PROVIDER TAXONOMY CODE": "207WX0110X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ophthalmology/Pediatric Ophthalmology and Strabismus Specialist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "18",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Ophthalmology",
+    "PROVIDER TAXONOMY CODE": "207WX0120X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ophthalmology, Cornea and External Diseases Specialist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "18",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Ophthalmology",
+    "PROVIDER TAXONOMY CODE": "207WX0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ophthalmic Plastic and Reconstructive Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "19",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Oral Surgery (Dentist only)",
+    "PROVIDER TAXONOMY CODE": "1223S0112X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ophthalmology, Dental Providers/Dentist, Oral & Maxillofacial Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "20",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Orthopedic Surgery",
+    "PROVIDER TAXONOMY CODE": "207X00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "20",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Orthopedic Surgery",
+    "PROVIDER TAXONOMY CODE": "207XS0114X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery, Adult Reconstructive Orthopedic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "20",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Orthopedic Surgery",
+    "PROVIDER TAXONOMY CODE": "207XX0004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery, Foot and Ankle Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "20",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Orthopedic Surgery",
+    "PROVIDER TAXONOMY CODE": "207XS0106X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery, Hand Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "20",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Orthopedic Surgery",
+    "PROVIDER TAXONOMY CODE": "207XS0117X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery, Orthopedic Surgery of the Spine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "20",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Orthopedic Surgery",
+    "PROVIDER TAXONOMY CODE": "207XX0801X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery, Orthopedic Trauma"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "20",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Orthopedic Surgery",
+    "PROVIDER TAXONOMY CODE": "207XP3100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery, Pediatric Orthopedic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "20",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Orthopedic Surgery",
+    "PROVIDER TAXONOMY CODE": "207XX0005X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "21",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Clinical Cardiac Electrophysiology",
+    "PROVIDER TAXONOMY CODE": "207RC0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Clinical Cardiatric Electrophysiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZP0101X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Anatomic Pathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZP0102X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Anatomic Pathology & Clinical Pathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZB0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Blood Banking & Transfusion Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZP0104X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Chemical Pathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZC0006X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Clinical Pathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZP0105X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Clinical Pathology/Laboratory Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZC0500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Cytopathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZD0900X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Dermapathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZF0201X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Forensic Pathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZH0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Hematology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZI0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Immunopathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZM0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Medical Microbiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZP0007X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Molecular Genetic Pathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZN0500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Neuropathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZP0213X  ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology, Pediatric Pathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "22",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pathology",
+    "PROVIDER TAXONOMY CODE": "207ZC0008X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pathology/Clinical Informatics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "207XX0005X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery/Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "207PS0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "207QS0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "207RS0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "204C00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Neuromusculoskeletal Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "2080S0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "2081P0301X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Brain Injury"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "2081S0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "2083S0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "23",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sports Medicine",
+    "PROVIDER TAXONOMY CODE": "2084S0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "24",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Plastic and Reconstructive Surgery",
+    "PROVIDER TAXONOMY CODE": "208200000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Plastic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "24",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Plastic and Reconstructive Surgery",
+    "PROVIDER TAXONOMY CODE": "2082S0099X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Plastic Surgery, Plastic Surgery Within the Head and Neck"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "24",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Plastic and Reconstructive Surgery",
+    "PROVIDER TAXONOMY CODE": "2082S0105X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Plastic Surgery, Surgery of the Hand"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "25",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Physical Medicine and Rehabilitation",
+    "PROVIDER TAXONOMY CODE": "208100000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "25",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Physical Medicine and Rehabilitation",
+    "PROVIDER TAXONOMY CODE": "2081H0002X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Hospice and Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "25",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Physical Medicine and Rehabilitation",
+    "PROVIDER TAXONOMY CODE": "2081N0008X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Neuromuscular Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "25",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Physical Medicine and Rehabilitation",
+    "PROVIDER TAXONOMY CODE": "2081P2900X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Pain Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "25",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Physical Medicine and Rehabilitation",
+    "PROVIDER TAXONOMY CODE": "2081P0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Pediatric Rehabilitation Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "25",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Physical Medicine and Rehabilitation",
+    "PROVIDER TAXONOMY CODE": "2081P0004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Spinal Cord Injury Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "25",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Physical Medicine and Rehabilitation",
+    "PROVIDER TAXONOMY CODE": "2081S0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Physical Medicine & Rehabilitation, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "26",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Psychiatry",
+    "PROVIDER TAXONOMY CODE": "2084P0800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Psychiatry "
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "26",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Psychiatry",
+    "PROVIDER TAXONOMY CODE": "2084P0301X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Psychiatry & Neurology/Respiratory, Developmental, Rehabilitative and Restorative Service , Brain Injury Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "27",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Geriatric Psychiatry",
+    "PROVIDER TAXONOMY CODE": "207QG0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Geriatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "28",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Colorectal Surgery (Proctology)",
+    "PROVIDER TAXONOMY CODE": "208C00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Colon & Rectal Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "29",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pulmonary Disease",
+    "PROVIDER TAXONOMY CODE": "207RP1001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Pulmonary Disease"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "30",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Diagnostic Radiology",
+    "PROVIDER TAXONOMY CODE": "2085R0202X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Radiology, Diagnostic Radiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "30",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Diagnostic Radiology",
+    "PROVIDER TAXONOMY CODE": "2085R0205X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Radiology, Radiological Physics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "30",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Diagnostic Radiology",
+    "PROVIDER TAXONOMY CODE": "2085U0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Radiology, Diagnostic Ultrasound"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "30",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Diagnostic Radiology",
+    "PROVIDER TAXONOMY CODE": "2085D0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Radiology, Diagnostic Neuroimaging"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "30",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Diagnostic Radiology",
+    "PROVIDER TAXONOMY CODE": "2085P0229X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Radiology, Pediatric Radiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "31",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Intensive Cardiac Rehabilitation",
+    "PROVIDER TAXONOMY CODE": "163WC3500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Nursing Service Providers, Registered Nurse, Cardiac Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "31",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Intensive Cardiac Rehabilitation",
+    "PROVIDER TAXONOMY CODE": "261QR0404X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Cardiac Rehabilitation,Clinic/Center"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "32",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Anesthesiology Assistant",
+    "PROVIDER TAXONOMY CODE": "367H00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Anesthesiologist Assistant"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "33",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Thoracic Surgery",
+    "PROVIDER TAXONOMY CODE": "208G00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Thoracic Surgery (Cardiothoracic Vascular Surgery)"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "34",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Urology",
+    "PROVIDER TAXONOMY CODE": "208800000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Urology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "34",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Urology",
+    "PROVIDER TAXONOMY CODE": "2088P0231X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Urology, Pediatric Urology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "34",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Urology",
+    "PROVIDER TAXONOMY CODE": "2088F0040X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Female Pelvic Medicine & Reconstructive Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111N00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NI0013X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Independent Medical Examiner"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NI0900X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Internist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NN0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Neurology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NN1001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Nutrition"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NX0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Occupational Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NX0800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Orthopedic"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NP0017X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Pediatric Chiropractor"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NR0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Radiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NR0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NS0005X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Sports Physician"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "35",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Chiropractic",
+    "PROVIDER TAXONOMY CODE": "111NT0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Chiropractic Providers/Chiropractor, Thermography"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "36",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Nuclear Medicine",
+    "PROVIDER TAXONOMY CODE": "207U00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Nuclear Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "36",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Nuclear Medicine",
+    "PROVIDER TAXONOMY CODE": "2085N0904X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Radiology/Neuroradiology/Nuclear Radiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "36",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Nuclear Medicine",
+    "PROVIDER TAXONOMY CODE": "207UN0903X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Nuclear Medicine, In Vivo & In Vitro Nuclear Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "36",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Nuclear Medicine",
+    "PROVIDER TAXONOMY CODE": "207UN0901X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Nuclear Medicine, Nuclear Cardiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "36",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Nuclear Medicine",
+    "PROVIDER TAXONOMY CODE": "207UN0902X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Nuclear Medicine, Nuclear Imaging & Therapy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "208000000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080A0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Adolescent Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080I0007X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Clinical & Laboratory Immunology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0006X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Developmental–Behavioral Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080H0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Hospice and Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080T0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Medical Toxicology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080N0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Neonatal-Perinatal Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0008X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Neurodevelopmental Disabilities"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0201X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Allergy & Immunology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0202X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Cardiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0203X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Critical Care Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0204X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Emergency Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0205X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Endocrinology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0206X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Gastroenterology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0207X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Hematology-Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0208X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Infectious Diseases"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0210X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Nephrology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0214X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Pulmonology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080P0216X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Rheumatology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080T0004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Pediatric Transplant Hepatology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080S0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080S0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080B0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics/Obesity Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "37",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pediatric Medicine",
+    "PROVIDER TAXONOMY CODE": "2080C0008X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics/Child Abuse Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "38",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Geriatric Medicine",
+    "PROVIDER TAXONOMY CODE": "207RG0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Geriatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "38",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Geriatric Medicine",
+    "PROVIDER TAXONOMY CODE": "207QG0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Geriatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "39",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Nephrology",
+    "PROVIDER TAXONOMY CODE": "207RN0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Nephrology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "40",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hand Surgery",
+    "PROVIDER TAXONOMY CODE": "2086S0105X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery, Surgery of the Hand"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "40",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hand Surgery",
+    "PROVIDER TAXONOMY CODE": "2082S0105X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Plastic Surgery, Surgery of the Hand"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "40",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hand Surgery",
+    "PROVIDER TAXONOMY CODE": "207XS0106X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Orthopedic Surgery, Hand Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "41",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Optometry",
+    "PROVIDER TAXONOMY CODE": "152W00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Eye and Vision Service Providers/Optometrist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "41",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Optometry",
+    "PROVIDER TAXONOMY CODE": "152WC0802X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Eye and Vision Service Providers/Optometrist, Corneal and Contact Management"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "41",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Optometry",
+    "PROVIDER TAXONOMY CODE": "152WL0500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Eye and Vision Service Providers/Optometrist, Low Vision Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "41",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Optometry",
+    "PROVIDER TAXONOMY CODE": "152WX0102X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Eye and Vision Service Providers/Optometrist, Occupational Vision"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "41",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Optometry",
+    "PROVIDER TAXONOMY CODE": "152WP0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Eye and Vision Service Providers/Optometrist, Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "41",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Optometry",
+    "PROVIDER TAXONOMY CODE": "152WS0006X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Eye and Vision Service Providers/Optometrist, Sports Vision"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "41",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Optometry",
+    "PROVIDER TAXONOMY CODE": "152WV0400X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Eye and Vision Service Providers/Optometrist, Vision Therapy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "42",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Nurse Midwife",
+    "PROVIDER TAXONOMY CODE": "367A00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Midwife, Certified Nurse"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "43",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Registered Nurse Anesthetist (CRNA)",
+    "PROVIDER TAXONOMY CODE": "367500000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Anesthetist, Certified Registered "
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "44",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Infectious Disease",
+    "PROVIDER TAXONOMY CODE": "207RI0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Infectious Disease"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "45",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Mammography Center",
+    "PROVIDER TAXONOMY CODE": "261QR0208X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic-Center, Radiology, Mammography"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "45",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Mammography Center",
+    "PROVIDER TAXONOMY CODE": "261QR0207X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic-Center, Radiology, Mobile Mammography"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "46",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Endocrinology",
+    "PROVIDER TAXONOMY CODE": "207RE0101X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Endocrinology, Diabetes & Metabolism"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "47",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Independent Diagnostic Testing Facility (IDTF)",
+    "PROVIDER TAXONOMY CODE": "293D00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Laboratories/Physiological Laboratory"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "48",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Podiatry",
+    "PROVIDER TAXONOMY CODE": "213E00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Podiatric Medicine & Surgery Service Providers/Podiatrist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "48",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Podiatry",
+    "PROVIDER TAXONOMY CODE": "213ES0103X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Podiatric Medicine & Surgery Service Providers/Podiatrist, Foot & Ankle Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "48",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Podiatry",
+    "PROVIDER TAXONOMY CODE": "213ES0131X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Podiatric Medicine & Surgery Service Providers/Podiatrist, Foot Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "48",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Podiatry",
+    "PROVIDER TAXONOMY CODE": "213EG0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Podiatric Medicine & Surgery Service Providers/Podiatrist, General Practice"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "48",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Podiatry",
+    "PROVIDER TAXONOMY CODE": "213EP1101X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Podiatric Medicine & Surgery Service Providers/Podiatrist, Primary Podiatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "48",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Podiatry",
+    "PROVIDER TAXONOMY CODE": "213EP0504X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Podiatric Medicine & Surgery Service Providers/Podiatrist, Public Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "48",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Podiatry",
+    "PROVIDER TAXONOMY CODE": "213ER0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Podiatric Medicine & Surgery Service Providers/Podiatrist, Radiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "48",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Podiatry",
+    "PROVIDER TAXONOMY CODE": "213ES0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Podiatric Medicine & Surgery Service Providers/Podiatrist, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "49",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Ambulatory Surgical Center",
+    "PROVIDER TAXONOMY CODE": "261QA1903X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic-Center, Ambulatory Surgical"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363L00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LA2100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Acute Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LA2200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Adult Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LC1500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Community Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LC0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Critical Care Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LF0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Family"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LG0600X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Gerontology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LN0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Neonatal"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LN0005X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Neonatal, Critical Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LX0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Obstetrics & Gynecology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LX0106X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Occupational Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LP0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LP0222X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Pediatrics, Critical Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LP1700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Perinatal"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LP2300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Primary Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LP0808X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Psychiatric/Mental Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LS0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, School"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "50",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Nurse Practitioner",
+    "PROVIDER TAXONOMY CODE": "363LW0102X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Nurse Practitioner, Women’s Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "51",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Orthotist",
+    "PROVIDER TAXONOMY CODE": "335E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Prosthetic/Orthotic Supplier"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "52",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Prosthetist",
+    "PROVIDER TAXONOMY CODE": "335E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Prosthetic/Orthotic Supplier"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "53",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Orthotist-Prosthetist",
+    "PROVIDER TAXONOMY CODE": "335E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Prosthetic/Orthotic Supplier"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "54",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Other Medical Supply Company",
+    "PROVIDER TAXONOMY CODE": "332B00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Durable Medical Equipment & Medical Supplies"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "55",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Individual Certified Orthotist",
+    "PROVIDER TAXONOMY CODE": "222Z00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative, and Restorative Service Providers/Orthotist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "56",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Individual Certified Prosthetist",
+    "PROVIDER TAXONOMY CODE": "224P00000X\r\n\r\n",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative, and Restorative Service Providers/Prosthetist\r\n"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "56",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Individual Certified Prosthetist",
+    "PROVIDER TAXONOMY CODE": "229N00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative, and Restorative Service Providers/Anaplastologist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "57",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Individual Certified Prosthetist-Orthotist",
+    "PROVIDER TAXONOMY CODE": "222Z00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative, and Restorative Service Providers/Orthotist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "57",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Individual Certified Prosthetist-Orthotist",
+    "PROVIDER TAXONOMY CODE": "229N00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative, and Restorative Service Providers/Anaplastologist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "57",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Individual Certified Prosthetist-Orthotist",
+    "PROVIDER TAXONOMY CODE": "224P00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative, and Restorative Service Providers/Prosthetist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "332B00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Durable Medical Equipment & Medical Supplies"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "333600000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336C0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Clinic Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336C0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Community/Retail Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336C0004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Compounding Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336H0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Home Infusion Therapy Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336I0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Institutional Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336L0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Long-term Care Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336M0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Mail Order Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336M0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Managed Care Organization Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336N0007X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Nuclear Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "58",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Pharmacist",
+    "PROVIDER TAXONOMY CODE": "3336S0011X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Specialty Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "59",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Ambulance Service Provider",
+    "PROVIDER TAXONOMY CODE": "341600000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Transportation Services/Ambulance"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "59",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Ambulance Service Provider",
+    "PROVIDER TAXONOMY CODE": "3416A0800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Transportation Services/Ambulance, Air Transport"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "59",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Ambulance Service Provider",
+    "PROVIDER TAXONOMY CODE": "3416L0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Transportation Services/Ambulance, Land Transport"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "59",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Ambulance Service Provider",
+    "PROVIDER TAXONOMY CODE": "3416S0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Transportation Services/Ambulance, Water Transport"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "60",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Public Health or Welfare Agency",
+    "PROVIDER TAXONOMY CODE": "251K00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Agencies/Public Health or Welfare"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "61",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Voluntary Health or Charitable Agency[1]",
+    "PROVIDER TAXONOMY CODE": "251V00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Agencies/Voluntary or Charitable"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103T00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TA0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Addiction (Substance Abuse Disorder)"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TA0700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Adult Development & Aging"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TC0700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Clinical"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TC2200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Clinical Child & Adolescent"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TB0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Cognitive & Behavioral"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TC1900X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Counseling"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TE1000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Educational"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TE1100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Exercise & Sports"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TF0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Family"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TF0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Forensic"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TP2701X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Group Psychotherapy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TH0004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TH0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Health Service"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TM1700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Men & Masculinity"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TM1800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Intellectual & Developmental Disabilities "
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TP0016X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Prescribing (Medical)"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TP0814X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Psychoanalysis"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TP2700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Psychotherapy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TR0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TS0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, School"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TW0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Women"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "106E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Assistant Behavior Analyst"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "62",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "106S00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Technician"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "63",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Portable X-Ray Supplier",
+    "PROVIDER TAXONOMY CODE": "335V00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Portable X-Ray Supplier"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "64",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Audiologist",
+    "PROVIDER TAXONOMY CODE": "231H00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Speech, Language and Hearing Service Providers/Audiologist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "64",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Audiologist",
+    "PROVIDER TAXONOMY CODE": "231HA2500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Speech, Language and Hearing Service Providers/Audiologist/Assistive Technology Supplier"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "64",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Audiologist",
+    "PROVIDER TAXONOMY CODE": "231HA2400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Speech, Language and Hearing Service Providers/Audiologist, Assistive Technology Practitioner"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225100000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251C2600X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Cardiopulmonary"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251E1300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Electrophysiology, Clinical"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251E1200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Ergonomics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251G0304X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Geriatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251H1200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Hand"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251H1300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Human Factors"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251N0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Neurology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251X0800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Orthopedic"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251P0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Physical Therapist, Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "65",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physical Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "2251S0007X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Rehabilitative & Restorative Service Providers/Physical Therapist, Sports"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "66",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Rheumatology",
+    "PROVIDER TAXONOMY CODE": "207RR0500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Rheumatology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225X00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XR0403X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Driving and Community Mobility"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XE0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Environmental Modification"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XE1200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Ergonomics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XF0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Feeding, Eating &Swallowing"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XG0600X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Gerontology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XH1200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Hand"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XH1300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Human Factors"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XL0004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Low Vision"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XM0800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Mental Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XN1300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Neurorehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XP0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "67",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Occupational Therapist in Private Practice",
+    "PROVIDER TAXONOMY CODE": "225XP0019X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative & Restorative Service Providers/Occupational Therapist, Physical Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "68",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Psychologist, Clinical",
+    "PROVIDER TAXONOMY CODE": "103TC0700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Psychologist, Clinical"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "69",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Clinical Laboratory",
+    "PROVIDER TAXONOMY CODE": "291U00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Laboratories/Clinical Medical Laboratory"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "70",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Clinic or Group Practice",
+    "PROVIDER TAXONOMY CODE": "261QM1300X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Multi-Specialty  "
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "70",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Clinic or Group Practice",
+    "PROVIDER TAXONOMY CODE": "261QP2000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Physical Therapy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "70",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Clinic or Group Practice",
+    "PROVIDER TAXONOMY CODE": "193200000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Group/Multi-Specialty"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "70",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Clinic or Group Practice",
+    "PROVIDER TAXONOMY CODE": "261Q00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Multi-Specialty  "
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "70",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Clinic or Group Practice",
+    "PROVIDER TAXONOMY CODE": "193400000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Group/Single-Specialty"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "71",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Registered Dietitian or Nutrition Professional",
+    "PROVIDER TAXONOMY CODE": "133V00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dietary & Nutritional Service Providers/Dietician, Registered"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "71",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Registered Dietitian or Nutrition Professional",
+    "PROVIDER TAXONOMY CODE": "133VN1006X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Metabolic"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "71",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Registered Dietitian or Nutrition Professional",
+    "PROVIDER TAXONOMY CODE": "133VN1004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Pediatric"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "71",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Registered Dietitian or Nutrition Professional",
+    "PROVIDER TAXONOMY CODE": "133VN1005X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Renal"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "71",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Registered Dietitian or Nutrition Professional",
+    "PROVIDER TAXONOMY CODE": "133VN1101X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Gerontological"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "71",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Registered Dietitian or Nutrition Professional",
+    "PROVIDER TAXONOMY CODE": "133VN1201X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Obesity and Weight Management"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "71",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Registered Dietitian or Nutrition Professional",
+    "PROVIDER TAXONOMY CODE": "133VN1301X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "71",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Registered Dietitian or Nutrition Professional",
+    "PROVIDER TAXONOMY CODE": "133VN1401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Pediatric Critical Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "71",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Registered Dietitian or Nutrition Professional",
+    "PROVIDER TAXONOMY CODE": "133VN1501X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dietary & Nutritional Service Providers/Dietician, Registered, Nutrition, Sports Dietetics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "72",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Pain Management",
+    "PROVIDER TAXONOMY CODE": "208VP0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pain Medicine, Pain Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "73",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Mass Immunizer Roster Biller[2]",
+    "PROVIDER TAXONOMY CODE": "",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": ""
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "74",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Radiation Therapy Center",
+    "PROVIDER TAXONOMY CODE": "261QR0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Radiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "75",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Slide Preparation Facility",
+    "PROVIDER TAXONOMY CODE": "247200000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Technologists, Technicians & Other Technical Service Providers/Technician, Other"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "76",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Peripheral Vascular Disease",
+    "PROVIDER TAXONOMY CODE": "2086S0129X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery, Vascular Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "77",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Vascular Surgery",
+    "PROVIDER TAXONOMY CODE": "2086S0129X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery, Vascular Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "78",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Cardiac Surgery",
+    "PROVIDER TAXONOMY CODE": "208G00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Thoracic Surgery (Cardiothoracic Vascular Surgery)"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "79",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Addiction Medicine",
+    "PROVIDER TAXONOMY CODE": "207L00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Anesthesiology, Addiction Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "79",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Addiction Medicine",
+    "PROVIDER TAXONOMY CODE": "207QA0401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Addiction Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "79",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Addiction Medicine",
+    "PROVIDER TAXONOMY CODE": "207RA0401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Addiction Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "79",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Addiction Medicine",
+    "PROVIDER TAXONOMY CODE": "2084A0401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Psychiatry & Neurology, Addiction Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "80",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Licensed Clinical Social Worker",
+    "PROVIDER TAXONOMY CODE": "1041C0700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Social Worker, Clinical"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "81",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Critical Care (Intensivists)",
+    "PROVIDER TAXONOMY CODE": "207RC0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Critical Care Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "82",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hematology",
+    "PROVIDER TAXONOMY CODE": "207RH0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Hematology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "83",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hematology-Oncology",
+    "PROVIDER TAXONOMY CODE": "207RH0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Hematology & Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083A0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine, Aerospace Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083T0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine, Medical Toxicology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083X0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine, Occupational Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083P0500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine,  Preventive Medicine/Occupational Environmental Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083P0901X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine, Public Health & General Preventive Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083S0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083P0011X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine, Undersea and Hyperbaric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083A0300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine/Addiction Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083B0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine/Obesity Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "84",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Preventive Medicine",
+    "PROVIDER TAXONOMY CODE": "2083C0008X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Preventive Medicine/Clinical Informatics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "85",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Maxillofacial Surgery",
+    "PROVIDER TAXONOMY CODE": "204E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Oral and Maxillofacial Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084A0401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084P0802X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Addiction Psychiatry"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084B0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Bariatric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084B0040X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Behavioral Neurology & Neuropsychiatry"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084P0804X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Child & Adolescent Psychiatry"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084N0600X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Clinical Neurophysiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084D0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Diagnostic Neuroimaging"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084F0202X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Forensic Psychiatry"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084P0805X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Geriatric Psychiatry"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084H0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Hospice & Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084P0005X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Neurodevelopmental Disabilities"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084N0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Neurology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084N0402X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Neurology with Special Qualifications in Child Neurology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084N0008X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Neuromuscular Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084P2900X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Pain Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084P0800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Psychiatry"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084P0015X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Psychosomatic Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084S0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084S0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "86",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Neuropsychiatry",
+    "PROVIDER TAXONOMY CODE": "2084V0102X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Vascular Neurology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "87[3]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "All Other Suppliers",
+    "PROVIDER TAXONOMY CODE": "332B00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Durable Medical Equipment & Medical Supplies"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "88",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Unknown Supplier/Provider Specialty[4]",
+    "PROVIDER TAXONOMY CODE": "",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": ""
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364S00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SA2100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Acute Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SA2200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Adult Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SC2300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Chronic Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SC1501X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Community Health/Public Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SC0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Critical Care Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SE0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Emergency"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SE1400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Ethics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SF0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Family Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SG0600X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Gerontology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SH1100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Holistic"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SH0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Home Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SI0800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Informatics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SL0600X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Long-term Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SM0705X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Medical-Surgical"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SN0000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Neonatal"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SN0800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Neuroscience"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SX0106X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Occupational Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SX0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SX0204X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Oncology, Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP1700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Perinatal"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP2800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Perioperative"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP0808X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP0809X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Adult"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP0807X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Child & Adolescent"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP0810X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Child & Family"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP0811X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Chronically Ill"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP0812X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Community"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SP0813X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Psychiatric/Mental Health, Geropsychiatric"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SR0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SS0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, School"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364ST0500X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Transplantation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "89",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Certified Clinical Nurse Specialist",
+    "PROVIDER TAXONOMY CODE": "364SW0102X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Clinical Nurse Specialist, Women’s Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "90",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Medical Oncology",
+    "PROVIDER TAXONOMY CODE": "207RX0202X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Medical Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "91",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Surgical Oncology",
+    "PROVIDER TAXONOMY CODE": "2086X0206X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Surgery, Surgical Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "92",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Radiation Oncology",
+    "PROVIDER TAXONOMY CODE": "2085R0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Radiology, Radiation Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "93",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Emergency Medicine",
+    "PROVIDER TAXONOMY CODE": "207P00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "93",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Emergency Medicine",
+    "PROVIDER TAXONOMY CODE": "207PE0004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine, Emergency Medical Services"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "93",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Emergency Medicine",
+    "PROVIDER TAXONOMY CODE": "207PH0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine, Hospice and Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "93",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Emergency Medicine",
+    "PROVIDER TAXONOMY CODE": "207PT0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine, Medical Toxicology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "93",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Emergency Medicine",
+    "PROVIDER TAXONOMY CODE": "207PP0204X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine, Pediatric Emergency Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "93",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Emergency Medicine",
+    "PROVIDER TAXONOMY CODE": "207PS0010X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine, Sports Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "93",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Emergency Medicine",
+    "PROVIDER TAXONOMY CODE": "207PE0005X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine, Undersea and Hyperbaric Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "93",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Emergency Medicine",
+    "PROVIDER TAXONOMY CODE": "146E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine/Community Paramedic"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "94",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Interventional Radiology",
+    "PROVIDER TAXONOMY CODE": "2085R0204X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Radiology, Vascular and Interventional Radiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "94",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Interventional Radiology",
+    "PROVIDER TAXONOMY CODE": "2085H0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospice & Palliative Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "95",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Advance Diagnostic Imaging",
+    "PROVIDER TAXONOMY CODE": "",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": ""
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "96[5]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Optician",
+    "PROVIDER TAXONOMY CODE": "156FX1800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Eye & Vision Service Providers/Technician/Technologist, Optician"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "97",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician Assistant",
+    "PROVIDER TAXONOMY CODE": "363A00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Physician Assistant"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "97",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician Assistant",
+    "PROVIDER TAXONOMY CODE": "363AM0700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Physician Assistant, Medical"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "97",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician Assistant",
+    "PROVIDER TAXONOMY CODE": "363AS0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Physician Assistants & Advanced Practice Nursing Providers/Physician Assistant, Surgical"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "98",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Gynecological Oncology",
+    "PROVIDER TAXONOMY CODE": "207VX0201X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Obstetrics & Gynecology, Gynecologic Oncology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "99",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Undefined Physician type[6]",
+    "PROVIDER TAXONOMY CODE": "208D00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/General Practice"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-General",
+    "PROVIDER TAXONOMY CODE": "282N00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/General Acute Care Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Acute Care",
+    "PROVIDER TAXONOMY CODE": "282N00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/General Acute Care Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Children’s (PPS excluded)",
+    "PROVIDER TAXONOMY CODE": "282NC2000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/General Acute Care Hospital, Children"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Long-Term (PPS excluded)",
+    "PROVIDER TAXONOMY CODE": "282E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Long Term Care Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Psychiatric (PPS excluded)",
+    "PROVIDER TAXONOMY CODE": "283Q00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Psychiatric Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Rehabilitation (PPS excluded)",
+    "PROVIDER TAXONOMY CODE": "283X00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Rehabilitation Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Short-Term (General and Specialty)",
+    "PROVIDER TAXONOMY CODE": "282N00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/General Acute Care Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital Units",
+    "PROVIDER TAXONOMY CODE": "273100000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospital Units/Epilepsy Unit"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital Units",
+    "PROVIDER TAXONOMY CODE": "276400000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospital Units/Rehabilitation/Substance Use Disorder Unit"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospitals",
+    "PROVIDER TAXONOMY CODE": "281P00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Chronic Disease Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospitals",
+    "PROVIDER TAXONOMY CODE": "281PC2000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Chronic Disease Hospital/Children"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospitals",
+    "PROVIDER TAXONOMY CODE": "282NR1301X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/General Acute Care Hospital/Rural"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospitals",
+    "PROVIDER TAXONOMY CODE": "282NW0100X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/General Acute Care Hospital/Women"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospitals",
+    "PROVIDER TAXONOMY CODE": "283XC2000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/General Acute Care Hospital/Children"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospitals",
+    "PROVIDER TAXONOMY CODE": "286500000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Military Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospitals",
+    "PROVIDER TAXONOMY CODE": "2865M2000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Military Hospital/Military General Acute Care Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospitals",
+    "PROVIDER TAXONOMY CODE": "2865X1600X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Military Hospital/Military General Acute Care Hospital. Operational (Transportable)"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Swing Bed Approved",
+    "PROVIDER TAXONOMY CODE": "275N00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospital Units/Medicare Defined Swing Bed Unit"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Psychiatric Unit",
+    "PROVIDER TAXONOMY CODE": "273R00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospital Units/Psychiatric Unit"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Rehabilitation Unit",
+    "PROVIDER TAXONOMY CODE": "273Y00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospital Units/Rehabilitation Unit"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospital-Specialty Hospital (cardiac, orthopedic, surgical)",
+    "PROVIDER TAXONOMY CODE": "284300000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Special(ty) Hospital"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Critical Access Hospital",
+    "PROVIDER TAXONOMY CODE": "282NC0060X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/General Acute Care Hospital, Critical Access"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A0[7]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Rural Emergency Hospitals",
+    "PROVIDER TAXONOMY CODE": "282N00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/General Acute Care Hospital, Critical Access"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A1[8]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Skilled Nursing Facility",
+    "PROVIDER TAXONOMY CODE": "314000000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Nursing and Custodial Care Facilities/Skilled Nursing Facility"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A1[8]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Skilled Nursing Facility",
+    "PROVIDER TAXONOMY CODE": "3140N1450X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Nursing & Custodial Care Facilities/Skilled Nursing Facility/Nursing Care, Pediatric"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A2[9]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Intermediate Care Nursing Facility",
+    "PROVIDER TAXONOMY CODE": "332B00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Durable Medical Equipment & Medical Supplies"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A2[9]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Intermediate Care Nursing Facility",
+    "PROVIDER TAXONOMY CODE": "315P00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Nursing & Custodial Care Facilities/Intermediate Care Facility, Mentally Retarded"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A3[10]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Other Nursing Facility",
+    "PROVIDER TAXONOMY CODE": "313M00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Nursing and Custodial Care Facilities/Nursing Facility"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A4[11]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Home Health Agency",
+    "PROVIDER TAXONOMY CODE": "251E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Agencies/Home Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A4[11]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Home Health Agency (Subunit)",
+    "PROVIDER TAXONOMY CODE": "251E00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Agencies/Home Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "333600000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336C0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Clinic Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336C0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Community/Retail Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336C0004X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Compounding Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336H0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Home Infusion Therapy Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336I0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Institutional Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336L0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Long-term Care Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336M0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Mail Order Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336M0003X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Managed Care Organization Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336N0007X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Nuclear Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "3336S0011X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Specialty Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "1835C0205X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Critical Care"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "1835P0200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Pediatrics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pharmacy ",
+    "PROVIDER TAXONOMY CODE": "1835P1400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Pharmacy, Pharmacist/Pain Management"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A6",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Supply Company with Respiratory Therapist",
+    "PROVIDER TAXONOMY CODE": "332B00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Durable Medical Equipment & Medical Supplies"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A7",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Department Store",
+    "PROVIDER TAXONOMY CODE": "332B00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Durable Medical Equipment & Medical Supplies"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A8",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Grocery Store",
+    "PROVIDER TAXONOMY CODE": "332B00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Durable Medical Equipment & Medical Supplies"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "A9[12]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Indian Health Service facility[13]",
+    "PROVIDER TAXONOMY CODE": "332800000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Indian Health Service/Tribal/Urban Indian Health (I/T/U) Pharmacy"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B1",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Oxygen supplier",
+    "PROVIDER TAXONOMY CODE": "332BX2000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Durable Medical Equipment & Medical Supplies, Oxygen Equipment & Supplies"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B2",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pedorthic personnel",
+    "PROVIDER TAXONOMY CODE": "222Z00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative and Restorative Service Providers/Orthotist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B2",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Pedorthic personnel",
+    "PROVIDER TAXONOMY CODE": "224P00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Respiratory, Developmental, Rehabilitative and Restorative Service Providers/Prosthetist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B3",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical supply company with pedorthic personnel",
+    "PROVIDER TAXONOMY CODE": "332B00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Durable Medical Equipment & Medical Supplies"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Rehabilitation Agency",
+    "PROVIDER TAXONOMY CODE": "261QR0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Organ Procurement Organization",
+    "PROVIDER TAXONOMY CODE": "335U00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers/Organ Procurement Organization"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Community Mental Health Center",
+    "PROVIDER TAXONOMY CODE": "261QM0801X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Mental Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Comprehensive Outpatient Rehabilitation Facility",
+    "PROVIDER TAXONOMY CODE": "261QR0401X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Rehabilitation, Comprehensive Outpatient Rehabilitation Facility (CORF)"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "End-Stage Renal Disease Facility",
+    "PROVIDER TAXONOMY CODE": "261QE0700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/End-Stage Renal Disease (ESRD) Treatment"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Federally Qualified Health Center",
+    "PROVIDER TAXONOMY CODE": "261QF0400X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Federally Qualified Health Center (FQHC)"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hospice",
+    "PROVIDER TAXONOMY CODE": "251G00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Agencies/Hospice Care, Community Based"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Histocompatibility Laboratory",
+    "PROVIDER TAXONOMY CODE": "291U00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Laboratories/Clinical Medical Laboratory"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Histocompatibility Laboratory",
+    "PROVIDER TAXONOMY CODE": "291900000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Laboratories/Military Clinical Medical Laboratory"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Outpatient Physical Therapy/Occupational Therapy/Speech Pathology Services ",
+    "PROVIDER TAXONOMY CODE": "261QR0400X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Rehabilitation Agency",
+    "PROVIDER TAXONOMY CODE": "315D00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Nursing & Custodial Care Facilities/Hospice, Inpatient"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Religious Non-Medical Health Care Institution",
+    "PROVIDER TAXONOMY CODE": "282J00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Hospitals/Religious Non-medical Health Care Institution"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B4[14]",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Rural Health Clinic ",
+    "PROVIDER TAXONOMY CODE": "261QR1300X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Rural Health"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "B5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Ocularist ",
+    "PROVIDER TAXONOMY CODE": "156FX1700X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Eye and Vision Services Providers, Technician/Technologist, Ocularist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C0",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sleep Medicine",
+    "PROVIDER TAXONOMY CODE": "207QS1201X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Family Medicine, Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C0",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sleep Medicine",
+    "PROVIDER TAXONOMY CODE": "207RS0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C0",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sleep Medicine",
+    "PROVIDER TAXONOMY CODE": "207YS0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Otolaryngology/Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C0",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sleep Medicine",
+    "PROVIDER TAXONOMY CODE": "2080S0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Pediatrics, Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C0",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sleep Medicine",
+    "PROVIDER TAXONOMY CODE": "2084S0012X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Psychiatry & Neurology, Sleep Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C0",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Sleep Medicine",
+    "PROVIDER TAXONOMY CODE": "261QS1200X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Ambulatory Health Care Facilities/Sleep Disorder Diagnostic"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C3",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Interventional Cardiology",
+    "PROVIDER TAXONOMY CODE": "207RI0011X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Internal Medicine, Interventional Cardiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Dentist",
+    "PROVIDER TAXONOMY CODE": "122300000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": " Dental Providers/Dentist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Dentist",
+    "PROVIDER TAXONOMY CODE": "1223G0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Dental Providers/Dentist/General Practice"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C6",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Hospitalist",
+    "PROVIDER TAXONOMY CODE": "208M00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Hospitalist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C7",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Advanced Heart Failure and Transplant Cardiology",
+    "PROVIDER TAXONOMY CODE": "207RA0001X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Advanced Heart Failure and Transplant Cardiology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C8",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Physician/Medical Toxicology",
+    "PROVIDER TAXONOMY CODE": "207PT0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Emergency Medicine, Medical Toxicology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "C9",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Hematopoietic Cell Transplantation and Cellular Therapy",
+    "PROVIDER TAXONOMY CODE": "",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": ""
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D1",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medicare Diabetes Preventive Program ",
+    "PROVIDER TAXONOMY CODE": "174H00000X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Other Service Providers, Health Educator"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D3",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Genetics and Genomics ",
+    "PROVIDER TAXONOMY CODE": "207SG0201X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Clinical Genetics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D3",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Genetics and Genomics ",
+    "PROVIDER TAXONOMY CODE": "207SG0202X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians, Medical Genetics/Clinical Biochemical Genetics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D3",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Genetics and Genomics ",
+    "PROVIDER TAXONOMY CODE": "207SG0203X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/ Medical Genetics/Clinical Molecular Genetics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D3",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Genetics and Genomics ",
+    "PROVIDER TAXONOMY CODE": "207SG0205X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Medical Genetics/Ph.D. Medical Genetics"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D3",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Medical Genetics and Genomics ",
+    "PROVIDER TAXONOMY CODE": "207SM0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Medical Genetics/Molecular Genetic Pathology"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D4",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Undersea and Hyperbaric Medicine ",
+    "PROVIDER TAXONOMY CODE": "207PE0005X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians/Undersea and Hyperbaric Medicine "
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D5",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Opioid Treatment Program ",
+    "PROVIDER TAXONOMY CODE": "261QR0405X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Ambulatory Health Care Facilities/Clinic/Center, Rehabilitation"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D6",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Home Infusion Therapy Services",
+    "PROVIDER TAXONOMY CODE": "3336H0001X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Suppliers, Pharmacy, Home Infusion Therapy Services"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D7",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Micrographic Dermatologic Surgery",
+    "PROVIDER TAXONOMY CODE": "207ND0101X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians, Dermatology, MOHS-Micrographic Surgery"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "D8",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Adult Congenital Heart Disease ",
+    "PROVIDER TAXONOMY CODE": "207RA0002X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Allopathic & Osteopathic Physicians, Internal Medicine"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "E1",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Marriage and Family Therapist ",
+    "PROVIDER TAXONOMY CODE": "106H00000X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Marriage and Family Therapist"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "E2",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Mental Health Counselor ",
+    "PROVIDER TAXONOMY CODE": "101YM0800X",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Counselor"
+  },
+  {
+    "MEDICARE SPECIALTY CODE": "E2",
+    "MEDICARE PROVIDER/SUPPLIER TYPE DESCRIPTION": "Licensed Professional Counselor",
+    "PROVIDER TAXONOMY CODE": "101YP2500X ",
+    "PROVIDER TAXONOMY DESCRIPTION:  TYPE, CLASSIFICATION, SPECIALIZATION": "Behavioral Health & Social Service Providers/Counselor"
+  }
+]

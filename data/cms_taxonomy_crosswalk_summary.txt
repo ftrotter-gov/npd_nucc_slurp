@@ -1,0 +1,9 @@
+CMS Medicare Provider and Supplier Taxonomy Crosswalk
+Source: https://data.cms.gov/data-api/v1/dataset/113eb0bc-0c9a-4d91-9f93-3f6b28c0bf6b/data
+CMS rows: 566
+Distinct Medicare specialties: 130
+Distinct nonblank taxonomy codes: 459
+Taxonomy codes with multiple Medicare specialties: 82
+Rows without a taxonomy code (Medicare specialties): 4 — 73, 88, 95, C9
+Taxonomy codes absent from the NUCC merge: 0
+Taxonomy codes with a NUCC deactivation date: 5 — 103TE1000X, 103TM1700X, 103TP2700X, 103TW0100X, 213EG0000X
